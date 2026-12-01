@@ -51,16 +51,20 @@ const Certs = () => {
     <p>TryHackMe SEC0 Certificate</p>
   </div>
   <div className="certificate">
-    <img src="Hacker Holidays Certification(HIDDEN).png" alt="Hacker Holidays Certificate"/>
-    <p>Hacker Holidays Certificate</p>
-  </div>
-  <div className="certificate">
     <img src="TryHackMe Cybersecurity 101 Path Certification(HIDDEN).png" alt="TryHackMe Cybersecurity 101 Path Certification"/>
     <p>TryHackMe Cybersecurity 101 Path Certification</p>
   </div>
   <div className="certificate">
-    <img src="TryHackMe Cybersecurity 101 Path Certification(HIDDEN).png" alt="TryHackMe Cybersecurity 101 Path Certification"/>
-    <p>TryHackMe Cybersecurity 101 Path Certification</p>
+    <img src="TryHackMe Downtime Certificate(HIDDEN).png" alt="TryHackMe Downtime Certificate"/>
+    <p>TryHackMe Downtime Certificate</p>
+  </div>
+  <div className="certificate">
+    <img src="TryHackMe SEC1 (Try 2)(HIDDEN).png" alt="TryHackMe SEC1 Certificate"/>
+    <p>TryHackMe SEC1 Certificate</p>
+  </div>
+  <div className="certificate">
+    <img src="TryHackMe SOC Level 1 Path Certification(HIDDEN).png" alt="TryHackMe SOC Level 1 Path Certification"/>
+    <p>TryHackMe SOC Level 1 Path Certification</p>
   </div>
 </div>
 </>
