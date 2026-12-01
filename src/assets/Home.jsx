@@ -10,9 +10,9 @@ const Home = () => {
       <details>
         <summary><div className="skill-item"><label htmlFor="ETH"><abbr title="Gaining unauthorized access to software for ethical purposes.">Ethical Hacking</abbr><br/>65% </label><progress id="ETH" value="65" max="100"></progress></div><br/></summary>
         <div className="skill-item"><label htmlFor="FS"><abbr title="Foundational hacking skills, such as networking and how systems work.">Foundational Skills</abbr><br/>100% </label><progress id="FS" value="100"></progress></div><br/>
-        <div className="skill-item"><label htmlFor="RT"><abbr title="Red teaming is an attacking surface. This includes pentesting and testing systems for vulnerabilities.">Red Teaming</abbr><br/>30% </label><progress id="RT" value="30" max="100"></progress></div><br/>
-        <div className="skill-item"><label htmlFor="BT"><abbr title="Blue teaming is a defensive surface. This includes defending outdated systems or patching vulnerabilities.">Blue Teaming</abbr><br/>10% </label><progress id="BT" value="10" max="100"></progress></div><br/>
-        <div className="skill-item"><label htmlFor="PT"><abbr title="Penetration Testing is where you test software for critical security flaws/vulnerabilities.">Pentesting</abbr><br/>20% </label><progress id="PT" value="20" max="100"></progress></div><br/>
+        <div className="skill-item"><label htmlFor="RT"><abbr title="Red teaming is an attacking surface. This includes pentesting and testing systems for vulnerabilities.">Red Teaming</abbr><br/>45% </label><progress id="RT" value="45" max="100"></progress></div><br/>
+        <div className="skill-item"><label htmlFor="BT"><abbr title="Blue teaming is a defensive surface. This includes defending outdated systems or patching vulnerabilities.">Blue Teaming</abbr><br/>47% </label><progress id="BT" value="47" max="100"></progress></div><br/>
+        <div className="skill-item"><label htmlFor="PT"><abbr title="Penetration Testing is where you test software for critical security flaws/vulnerabilities.">Pentesting</abbr><br/>35% </label><progress id="PT" value="35" max="100"></progress></div><br/>
       </details>
       <hr/>
     <div className="skill-item"><label htmlFor="HTML"><abbr title="HyperText Markup Language, the standard language for websites.">HTML</abbr><br/>80% </label><progress id="HTML" value="80" max="100"></progress></div><br/>

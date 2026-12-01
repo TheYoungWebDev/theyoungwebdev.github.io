@@ -39,6 +39,24 @@ const About = () => {
                 <p>Passed TryHackMe's SEC0 certification exam with a pass of 480 on my second try.</p>
             </div>
         </div>
+        <div className="container left">
+            <div className="content">
+                <h1>September 6th, 2026</h1>
+                <p>Passed TryHackMe's SEC1 certification exam with a pass of 490 on my second try.</p>
+            </div>
+        </div>
+        <div className="container right">
+            <div className="content">
+                <h1>September 17th, 2026</h1>
+                <p>Passed TryHackMe's SEC1 certification exam with a pass of 490 on my second try.</p>
+            </div>
+        </div>
+        <div className="container right">
+            <div className="content">
+                <h1>August 17th, 2026</h1>
+                <p>Passed TryHackMe's SEC0 certification exam with a pass of 480 on my second try.</p>
+            </div>
+        </div>
 </div>
 <p style={{color: "blue"}}>And I'm continuing my journey!</p>
     </div>
