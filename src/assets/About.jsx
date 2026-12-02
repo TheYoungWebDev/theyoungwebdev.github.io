@@ -51,10 +51,10 @@ const About = () => {
                 <p>Passed TryHackMe's SEC1 certification exam with a pass of 490 on my second try.</p>
             </div>
         </div>
-        <div className="container right">
+        <div className="container left">
             <div className="content">
-                <h1>August 17th, 2026</h1>
-                <p>Passed TryHackMe's SEC0 certification exam with a pass of 480 on my second try.</p>
+                <h1>November 18th, 2026</h1>
+                <p>Hopped back into Semicolon Academy and started the Bug Bounty and Penetration Testing course.</p>
             </div>
         </div>
 </div>
